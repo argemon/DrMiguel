@@ -7,21 +7,22 @@
     "start": "next start"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^5",
+    "@fontsource-variable/lora": "^5",
+    "@radix-ui/react-accordion": "^1.2.12",
+    "@vercel/analytics": "^2.0.1",
+    "lucide-react": "^0.577.0",
     "next": "^16",
     "react": "^19",
-    "react-dom": "^19",
-    "@fontsource-variable/lora": "^5",
-    "@fontsource-variable/inter": "^5",
-    "lucide-react": "^0.577.0",
-    "@radix-ui/react-accordion": "^1.2.12"
+    "react-dom": "^19"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "postcss": "^8",
     "tailwindcss": "^4",
-    "@tailwindcss/postcss": "^4",
-    "postcss": "^8"
+    "typescript": "^5"
   }
 }
