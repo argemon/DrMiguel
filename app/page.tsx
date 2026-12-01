@@ -2,7 +2,7 @@ import { Header } from "../components/header";
 import { Introduction } from "../components/introduction";
 import { Care } from "../components/care";
 import { Questions } from "../components/questions";
-import { Label, ContactLink, ChatIcon } from "../components/contact-link";
+import { Label, ContactLink } from "../components/contact-link";
 import { external, profile } from "../lib/profile";
 export default function Page() {
   return (
@@ -43,22 +43,11 @@ export default function Page() {
           </small>
         </div>
         <div className="footer-links">
-          <a href={profile.whatsapp} {...external}>
-            WhatsApp: {profile.phone}
-          </a>
           <a href={profile.instagram} {...external}>
             Instagram: {profile.handle}
           </a>
         </div>
       </footer>
-      <a
-        className="float"
-        href={profile.whatsapp}
-        {...external}
-        aria-label="Conversar com Miguel no WhatsApp"
-      >
-        <ChatIcon />
-      </a>
     </>
   );
 }

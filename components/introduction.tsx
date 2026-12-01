@@ -13,10 +13,8 @@ export function Introduction() {
             <em>novos caminhos.</em>
           </h1>
           <p className="lead">
-            Psicoterapia com Dr. Miguel Americo, especialista em Terapia
-            Cognitivo-Comportamental e práticas baseadas em evidências. Um
-            cuidado que une escuta, conhecimento científico e atenção à sua
-            história.
+            Com Dr. Miguel Americo, encontre um momento na sua rotina para
+            olhar para si, falar sobre o que pesa e cuidar da sua saúde emocional.
           </p>
           <p className="credential">{profile.registration}</p>
           <div className="actions">
@@ -57,19 +55,16 @@ export function Introduction() {
               sizes="(max-width: 740px) 90vw, 440px"
             />
           </div>
-          <div>
+          <div className="about-copy">
             <Label>Sobre o psicólogo</Label>
             <h2>Conheça Miguel Americo</h2>
             <p className="credential">{profile.registration}</p>
             <p>
-              Sou psicólogo, especialista em Terapia Cognitivo-Comportamental e
-              práticas baseadas em evidências. Meu trabalho parte da escuta da
-              sua história e da compreensão do que faz sentido para você.
-            </p>
-            <p>
-              A proposta é construir um processo terapêutico em colaboração, com
-              espaço para compreender dificuldades, estabelecer objetivos e
-              acompanhar o percurso.
+              Sou Miguel Americo, psicólogo especialista em Terapia
+              Cognitivo-Comportamental. Atendo adultos de forma online, com uma
+              escuta acolhedora e respeito ao ritmo de cada pessoa. Meu trabalho
+              é conhecer sua história e construir, junto com você, um caminho
+              de cuidado que faça sentido para a sua vida.
             </p>
           </div>
         </div>

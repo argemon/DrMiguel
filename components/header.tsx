@@ -2,12 +2,12 @@
 import { useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { profile } from "../lib/profile";
-import { ContactLink } from "./contact-link";
 const links = [
   ["Sobre", "sobre"],
   ["Abordagem", "abordagem"],
   ["Atendimento", "atendimento"],
   ["Dúvidas", "duvidas"],
+  ["Contato", "contato"],
 ];
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -39,7 +39,6 @@ export function Header() {
             </a>
           ))}
         </nav>
-        <ContactLink kind="header-cta">Conversar no WhatsApp</ContactLink>
         <button
           ref={ref}
           className="menu-toggle"

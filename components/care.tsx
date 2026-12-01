@@ -1,4 +1,4 @@
-import { ContactLink, Label } from "./contact-link";
+import { Label } from "./contact-link";
 const steps = [
   [
     "Entre em contato",
@@ -19,18 +19,22 @@ export function Care() {
       <section id="abordagem" className="approach section">
         <div className="wrap split">
           <div>
-            <Label>Abordagem</Label>
-            <h2>Ciência e escuta no mesmo cuidado.</h2>
+            <Label>Benefícios da abordagem</Label>
+            <h2>Compreender, experimentar e transformar.</h2>
           </div>
           <div>
             {[
               [
-                "Terapia Cognitivo-Comportamental",
-                "Na TCC, o processo terapêutico explora as relações entre pensamentos, emoções e comportamentos, considerando as situações vividas e os objetivos de cada pessoa.",
+                "Mais clareza sobre o que você sente",
+                "Entender a relação entre pensamentos, emoções e comportamentos pode ajudar a reconhecer padrões e perceber novas formas de lidar com situações difíceis.",
               ],
               [
-                "Práticas baseadas em evidências",
-                "O cuidado considera o conhecimento científico disponível, a experiência clínica e as características, preferências e contexto de cada pessoa.",
+                "Recursos para o dia a dia",
+                "Ao longo das sessões, você pode desenvolver estratégias para enfrentar dificuldades e fazer escolhas com mais autonomia, levando o aprendizado para além da terapia.",
+              ],
+              [
+                "Um processo com direção",
+                "Objetivos definidos em conjunto e o acompanhamento do percurso ajudam a ajustar o cuidado às suas necessidades, com práticas orientadas por evidências científicas.",
               ],
             ].map(([t, p]) => (
               <article key={t}>
@@ -53,10 +57,6 @@ export function Care() {
             </li>
           ))}
         </ol>
-        <div className="step-contact">
-          <p>Quer entender se esse atendimento faz sentido para você?</p>
-          <ContactLink>Tirar dúvidas pelo WhatsApp</ContactLink>
-        </div>
       </section>
     </>
   );
